@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centre d'aide · FRAME</title>
+<meta name="description" content="Installer FRAME, premier lancement, extensions, lecture, mises à jour, journaux et données.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="FRAME">
+<meta property="og:title" content="Centre d'aide">
+<meta property="og:description" content="Installer FRAME, premier lancement, extensions, lecture, mises à jour, journaux et données.">
+<meta property="og:image" content="https://frame-app.fr/assets/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La page d'accueil de FRAME : un film proposé en grand et les séries à reprendre">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://frame-app.fr/aide.html">
+<meta property="og:url" content="https://frame-app.fr/aide.html">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="FRAME, accueil"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ab94"/><stop offset=".55" stop-color="#ef947c"/><stop offset="1" stop-color="#c8503a"/></linearGradient></defs><path d="M8 4.5c0-1.6 1.7-2.5 3-1.7l17 10.6c1.3.8 1.3 2.6 0 3.4L11 27.4c-1.3.8-3-.1-3-1.7z" fill="none" stroke="url(#m)" stroke-width="3.2" stroke-linejoin="round"/><path d="M13 11.5v9l7.4-4.5z" fill="url(#m)"/></svg><span>FRAME</span></a>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="notes-de-version.html">Notes de version</a><div class="menu"><a href="aide.html" aria-current="page">Aide <svg class="ic" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="menu-liste"><a href="aide.html">Guide de démarrage</a><a href="faq.html">Questions fréquentes</a><a href="statut.html">Statut</a><a href="contact.html">Contact</a></div></div></nav>
+  <a class="windows" href="telechargement.html"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M1 1h10.4v10.4H1zM12.6 1H23v10.4H12.6zM1 12.6h10.4V23H1zM12.6 12.6H23V23H12.6z" fill="currentColor"/></svg>Version Windows <svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+</header>
+<main id="contenu" class="page">
+<h1>Centre d'aide</h1>
+<nav class="toc" aria-label="Sommaire"><a href="#installer">Installer</a><a href="#premier">Premier lancement</a><a href="#tmdb">Données TMDB</a><a href="#extensions">Extensions</a><a href="#lecture">Lecture</a><a href="#maj">Mises à jour</a><a href="#probleme">En cas de problème</a><a href="#donnees">Vos données</a></nav>
+<section id="installer"><h2>Installer</h2>
+<ol><li>Téléchargez l'installateur depuis la page <a href="telechargement.html">Téléchargement</a> (uniquement depuis ce site).</li><li>Vérifiez son empreinte SHA-256.</li><li>Lancez-le : l'installation se fait pour votre compte, sans droits administrateur, et crée un raccourci dans le menu Démarrer.</li></ol></section>
+<section id="premier"><h2>Premier lancement</h2>
+<p>FRAME démarre son service local (quelques secondes ; davantage au tout premier lancement, le temps de préparer la base). Créez votre compte : il est stocké sur votre ordinateur. Trois packs de bienvenue vous attendent à la fin de l'accueil.</p></section>
+<section id="tmdb"><h2>Données TMDB</h2>
+<p>FRAME est livré avec un catalogue local de films et séries. Pour des fiches à jour (sorties récentes, distributions, « Où regarder »), FRAME utilise l'API de The Movie Database avec <strong>votre propre clé</strong>, gratuite pour un usage personnel : créez-la sur le site de TMDB, puis enregistrez le « jeton d'accès en lecture » dans un fichier <code>frame.env</code> placé dans <code>%APPDATA%\app.frame.desktop</code> :</p>
+<pre><code>TMDB_READ_TOKEN=votre_jeton</code></pre>
+<p>Ce fichier n'est lu que par FRAME sur votre ordinateur ; seules les variables TMDB y sont prises en compte.</p></section>
+<section id="extensions"><h2>Extensions</h2>
+<p>Extensions › Ajouter une extension : collez l'adresse de son manifeste (<code>…/manifest.json</code>). FRAME n'accepte que le HTTPS, refuse les adresses du réseau local, n'exécute jamais de code venu d'une extension et n'affiche jamais votre configuration en entier. Vous êtes responsable des extensions que vous installez : n'utilisez que des sources auxquelles vous avez légitimement accès.</p>
+<p>L'extension « Films libres (démo) », intégrée, propose des œuvres sous licence Creative Commons pour essayer la lecture.</p></section>
+<section id="lecture"><h2>Lecture</h2>
+<p>Paramètres › Lecture, Image, Audio, Sous-titres. L'assistant d'affichage mesure ce que votre écran prend en charge ; tant qu'il n'a rien mesuré, FRAME ne suppose rien. Raccourcis du lecteur : Espace ou K (lecture/pause), F (plein écran), M (son coupé), flèches gauche/droite (±10 s), haut/bas (volume), Échap (quitter). Ctrl + K ouvre la recherche partout.</p></section>
+<section id="maj"><h2>Mises à jour</h2>
+<p>Paramètres › Mise à jour : « Rechercher une mise à jour ». Une mise à jour n'est installée qu'à votre demande ; sa signature est vérifiée avant toute installation, et une version dont la signature ne correspond pas est refusée. Vos données ne sont pas touchées.</p></section>
+<section id="probleme"><h2>En cas de problème</h2>
+<ul><li>« FRAME semble déjà ouvert » : une autre fenêtre FRAME tourne déjà, ou un autre programme utilise le port local 3187.</li>
+<li>FRAME se relance seul jusqu'à trois fois si son service local s'arrête ; au-delà, la page de démarrage propose « Ouvrir le dossier des journaux ».</li>
+<li>Après un arrêt brutal, FRAME le signale au lancement suivant ; vos données ne sont pas supprimées.</li>
+<li>Journaux : <code>%LOCALAPPDATA%\app.frame.desktop\logs</code> (les dix derniers démarrages sont conservés). Ils ne contiennent ni mot de passe ni jeton ; relisez-les avant de les transmettre.</li></ul></section>
+<section id="donnees"><h2>Vos données</h2>
+<p>Comptes, notes, cartes, reprises de lecture et fichiers importés sont enregistrés dans <code>%APPDATA%\app.frame.desktop</code>, sur votre ordinateur. Paramètres › Confidentialité › Mes données permet de tout exporter (JSON) ou de supprimer votre compte. Voir <a href="confidentialite.html">Confidentialité</a>.</p></section>
+</main>
+<footer class="foot"><div>
+  <nav aria-label="Informations"><a href="telechargement.html">Téléchargement</a><a href="aide.html" aria-current="page">Aide</a><a href="faq.html">FAQ</a><a href="statut.html">Statut</a><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgu.html">Conditions d'utilisation</a></nav>
+  <p>Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.</p>
+  <p>FRAME est un lecteur et un organisateur : il n'héberge, ne fournit ni ne distribue aucun film ou série. Windows 10 et 11 (64 bits) uniquement.</p>
+</div></footer>
+</body>
+</html>

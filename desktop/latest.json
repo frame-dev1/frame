@@ -1,0 +1,11 @@
+{
+  "version": "0.6.15",
+  "notes": "- Lecture : la vidéo marche aussi sur un Windows tout neuf.\n- Mises à jour : FRAME sait où les chercher.\n- Saison 01 : elle repart de zéro, jusqu'au 24 janvier.\n- Découverte du jour : choix revus, plus de courts métrages.",
+  "pub_date": "2026-12-28T20:08:11.183Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSczRUdit1K2ZEZUFSOU5MT0ZnTFdXR25Rcmg5WGEvVVd5Yk96K0NvcnNSWnlwcVExK01YWTB5TldQSHIvN1JKV3U4Skx6SnRIVHY0YS96QVcvTHJ2bXFSaFlxSmFHZEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg4NDkxCWZpbGU6RlJBTUVfMC42LjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTUKR29yWStnTGdRUndNVlpsVW85Uk1RMTdyanB5R1drc1BQWlJHV3ZrR253cnB6N3ROYTgrYUhkZGVGRXNyZjI0M0FFaXdpWGl3ZDJaMi8zaGo3NG1EQ3c9PQo=",
+      "url": "https://github.com/frame-dev1/frame/releases/download/v0.6.15/FRAME_0.6.15_x64-setup.exe"
+    }
+  }
+}
