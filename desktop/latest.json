@@ -1,11 +1,11 @@
 {
-  "version": "0.6.17",
-  "notes": "- Mises à jour : l'installation depuis FRAME s'arrêtait parfois avant la fin. Corrigé.",
-  "pub_date": "2026-12-29T00:23:14.805Z",
+  "version": "0.6.18",
+  "notes": "- Sous-titres : ceux des extensions arrivent maintenant même quand le service refuse les demandes trop rapprochées, les forcés en premier.\n- Sous-titres forcés : le lecteur dit combien il y a de répliques, et quand vient la prochaine.\n- Cartes sans affiche : une option dans Paramètres › Apparence.",
+  "pub_date": "2026-12-31T00:45:53.822Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSczRUdit1K2ZEZUp6dVptV2RNQkpNNkhUdTBKOEwxb3hWRFJuOEJaR2gyZFU1L3JMT3JBR2JUU3QxaHBhcFdiRTN1ZnJkckZ3YU9BRnNreG1CaUwzMXBMSUhUb21JVWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNzk0CWZpbGU6RlJBTUVfMC42LjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTcKbXRWUHhrMXZOOHNHdE56eGJoRDBBNzYzSnRWTWIrSkovTlZkM0prdjJKYkV2a1hHZzh2b1RrV0JISmk0NTI0Wkd3SmgrQ3JPd0FkYUVibldmOTdYQUE9PQo=",
-      "url": "https://github.com/frame-dev1/frame/releases/download/v0.6.17/FRAME_0.6.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSczRUdit1K2ZEZUh2cFZHQWl6Ukh2NHNXaHJNbnh5dkhScVZyUWhDT0pQcE45NVJPZHRHTG5ITzI2blB6WVA5MmxxMkNtTjI5K0Y4N1RCNzR4WWJnMllSV2RaSDhLQVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc3OTU0CWZpbGU6RlJBTUVfMC42LjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTgKK1ZlWFlSZWJwT05pTHRZMkRyNTFGdjVCaUltT3BOZVp4ajZTeDhVZmNUQnl0M2FEYTZOcnlCWUY2TWpjaVE2QzY0MWcreFZrZWhzeE9yNlRHTVZhQlE9PQo=",
+      "url": "https://github.com/frame-dev1/frame/releases/download/v0.6.18/FRAME_0.6.18_x64-setup.exe"
     }
   }
 }
